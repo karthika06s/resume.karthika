@@ -1,0 +1,86 @@
+.resume-container {
+    width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: white;
+    color: black;
+    font-family: "Times New Roman", serif;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 32px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 26px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+.section-title {
+    background-color: #e5e5e5;
+    padding: 8px;
+    border-left: 5px solid #333;
+    margin-top: 25px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+    font-size: 15px;
+}
+
+th {
+    background-color: #f0f0f0;
+}
+
+li {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.signature {
+    text-align: right;
+}
+.photo-section {
+    text-align: center;
+}
+
+.photo-section img {
+    width: 140px;
+    height: 170px;
+    border: 2px solid black;
+    object-fit: cover;
+}
+
+.photo-section h4 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #0d6efd;
+    font-size: 18px;
+}
+
+.photo-section p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
